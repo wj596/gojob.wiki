@@ -23,9 +23,9 @@ logger:
 
 4、双击 'gojob.exe', 即可看到启动界面
 
-<img src="https://github.com/wj596/shares/blob/master/gojob/gojob1.png" width="60%">
+<img src="https://github.com/wj596/shares/blob/master/gojob/gojob10.png">
 
-5、浏览器访问 ‘ http://localhost:8071/ ’  ，使用初始的用户名admin 密码 123456   即可进入系统
+5、浏览器访问 ‘ http://localhost:8071/ ’  ，使用初始的用户名admin 密码 123456   即可进入系统。 别忘了修改您的密码
 
 7、点击菜单栏 "任务管理"  点击 "添加"按钮，建立一个测试任务
 
@@ -39,6 +39,14 @@ logger:
 
  节点地址  填写：127.0.0.1:8071
 
-点击"提交" 即可，如下图
+点击"提交" 即可，如下图：
 
-8、点击菜单栏 "调度日志"  可以看到该任务的执行日志
+<img src="https://github.com/wj596/shares/blob/master/gojob/gojob11.png">
+
+任务建立完成，任务列表，如下图：
+
+<img src="https://github.com/wj596/shares/blob/master/gojob/gojob12.png">
+
+8、点击菜单栏 "调度日志"  可以看到该任务的执行日志，如下图：
+
+<img src="https://github.com/wj596/shares/blob/master/gojob/gojob13.png">
